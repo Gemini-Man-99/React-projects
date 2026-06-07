@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: black;
+  transition: background 0.7s ease;
+}
+
+
+.color_container {
+  width: clamp(300px, 85%, 800px);
+  height: clamp(300px, 40%, 800px);
+  display: grid;
+  grid-template-columns: repeat(8,1fr);
+}
+
+.color {
+  border-radius: 3.5rem;
+  box-shadow: -3px 0px 15px;
+   margin-right: -10px;
+  position: relative;
+  cursor: pointer;
+   transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+
+.color1{
+  background: #d34a4a;
+}
+
+.color2{
+   background: #e27933;
+}
+
+.color3{
+   background: rgb(255, 174, 0);
+}
+
+.color4{
+   background: #ffe600;
+}
+
+.color5{
+   background: #f7f5f5;
+}
+
+.color6{
+   background: #8e97af;
+}
+
+.color7{
+   background: #65657e;
+}
+
+.color8{
+   background: rgb(63, 63, 88);
+}
+
+.color--active {
+  transform: translateY(-20px);
+  z-index: 10;
+}
+
+.border-ring {
+  position: absolute;
+  inset: -3px;
+  border-radius: calc(3.5rem + 3px);
+  border: 3px solid transparent;
+  pointer-events: none;
+}
+
+.color--active .border-ring {
+  animation: drawBorder 0.7s ease forwards;
+}
+
+@keyframes drawBorder {
+  0% {
+    border-color: rgba(255, 255, 255, 0);
+    clip-path: inset(0 100% 0 0 round 3.5rem);
+  }
+  100% {
+    border-color: rgba(255, 255, 255, 0.85);
+    clip-path: inset(0 0% 0 0 round 3.5rem);
+  }
+}
+
+.randomize-btn {
+  display: block;
+  background: rgba(104, 95, 95, 0.164);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  border-radius: 2rem;
+  padding: 0.55rem 1.6rem;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.03em;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.randomize-btn:hover { background: rgba(165, 160, 160, 0.18); }
+.randomize-btn:active { transform: scale(0.97); }
+
+
+/* butterfly orbit path */
+.butterfly-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  animation: orbitPath linear infinite;
+  pointer-events: none;
+}
+
+@keyframes orbitPath {
+  0%   { transform: translate(-50%, -50%) rotate(0deg)   translateX(42%) translateY(0px); }
+  25%  { transform: translate(-50%, -50%) rotate(90deg)  translateX(42%) translateY(0px); }
+  50%  { transform: translate(-50%, -50%) rotate(180deg) translateX(42%) translateY(0px); }
+  75%  { transform: translate(-50%, -50%) rotate(270deg) translateX(42%) translateY(0px); }
+  100% { transform: translate(-50%, -50%) rotate(360deg) translateX(42%) translateY(0px); }
+}
+
+/* wing flapping */
+.butterfly-flap {
+  animation: flap 0.35s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+@keyframes flap {
+  0%   { transform: scaleX(1); }
+  100% { transform: scaleX(0.3); }
+}
+
+/* counter-rotate so butterfly always faces forward */
+.butterfly-flap svg {
+  animation: counterRotate linear infinite;
+  animation-duration: inherit;
+}
+
+/* the orbit is an oval, not perfect circle — squeeze Y axis */
+.main {
+  position: relative; /* add this to your existing .main */
+  overflow: hidden;
+}

@@ -1,0 +1,17 @@
+{
+  "blogs": [
+    {
+      "title": "djdjdjddj",
+      "body": "djdjdjdjdkkkdkd",
+      "author": "mario",
+      "id": "r72OkjR2l5U"
+    },
+    {
+      "title": "fhhdhd",
+      "body": "didididd",
+      "author": "mario",
+      "id": "axDpf0sXpKo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

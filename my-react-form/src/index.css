@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+   background-color: rgb(195, 190, 190); 
+   padding: 0.1rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    background: white;
+    border-radius: 20px;
+    padding: 1.2rem;
+}
+
+h4 {
+    text-align: center;
+    margin-bottom: 1.2rem;
+    font-size: 1.2rem;
+    color: #4c4848;
+}
+
+label {
+    font-size: 0.7rem;
+    margin-bottom: 0.2rem;
+}
+
+input {
+    margin-bottom: 0.5rem;
+    font-size: 0.5rem;
+    padding: 0.3rem;
+    border: 1px solid #ded7d7;
+    outline: none;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.option input {
+    transform: scale(0.65); 
+}
+
+.option label {
+    margin-bottom: 0.35rem;
+}
+
+input[type = "file"]{
+    width: 100%;
+}
+
+select  {
+    font-size: 0.6rem ;
+    padding: 0.3rem;
+    outline: none;
+    border: 1px solid #d8d4d4;
+    margin-bottom: 0.7rem;
+}
+
+textarea {
+    height: 110px;
+    font-size: 0.55rem;
+    padding: 0.2rem;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+button {
+    padding: 0.7rem 3.2rem;
+    border-radius: 5px;
+    background: #03a403d5;
+    color: white;
+    border: none;
+    font-size: 0.7rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: flex-start;
+        padding: 1.5rem 1rem;
+        min-height: 100vh;
+        height: auto;
+    }
+ 
+    .container {
+        width: 100%;
+        padding: 0.2rem;
+    }
+ 
+    .form {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        padding: 1.5rem;
+        border-radius: 16px;
+    }
+ 
+    h4 {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+ 
+    label {
+        font-size: 0.75rem;
+    }
+ 
+    input {
+        font-size: 0.65rem;
+        padding: 0.4rem;
+    }
+ 
+    select {
+        font-size: 0.65rem;
+        padding: 0.4rem;
+    }
+ 
+    textarea {
+        font-size: 0.65rem;
+        height: 100px;
+    }
+ 
+    button {
+        padding: 0.7rem 2.5rem;
+        font-size: 0.75rem;
+    }
+}
+ 
+ 
+/* ── Mobile (≤480px) ── */
+@media (max-width: 480px) {
+    body {
+        align-items: flex-start;
+        padding: 1rem 0.5rem;
+        min-height: 100vh;
+        height: auto;
+    }
+ 
+    .container {
+        width: 100%;
+        padding: 0.1rem;
+    }
+ 
+    .form {
+        width: 100%;
+        max-width: 100%;
+        padding: 1rem;
+        border-radius: 12px;
+    }
+ 
+    h4 {
+        font-size: 1rem;
+        margin-bottom: 0.9rem;
+    }
+ 
+    label {
+        font-size: 0.72rem;
+    }
+ 
+    input {
+        font-size: 0.65rem;
+        padding: 0.4rem;
+        margin-bottom: 0.4rem;
+    }
+ 
+    .option {
+        gap: 6px;
+        flex-wrap: wrap;         /* prevents overflow if labels are long */
+        justify-content: flex-start;
+        padding-left: 0.2rem;
+    }
+ 
+    select {
+        font-size: 0.65rem;
+        padding: 0.4rem;
+        width: 100%;
+    }
+ 
+    textarea {
+        font-size: 0.65rem;
+        height: 90px;
+        padding: 0.3rem;
+    }
+ 
+    .btns {
+        flex-direction: column;  /* stack buttons vertically on small screens */
+        gap: 8px;
+    }
+ 
+    button {
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 0.75rem;
+        text-align: center;
+    }
+}

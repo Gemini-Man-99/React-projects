@@ -1,0 +1,101 @@
+{
+  "users": [
+    {
+      "firstName": "tom",
+      "lastName": "kiishi",
+      "email": "iretomiwakilshi@gmail.com",
+      "phone": "08035636039",
+      "gender": "Male",
+      "subjects": [
+        "English",
+        "Maths",
+        "Physics"
+      ],
+      "url": "lrlrlrrllrrllrlr",
+      "option": "fTTeacher",
+      "message": "ellrrlrllr",
+      "id": "Q8i3AUdPSHM"
+    },
+    {
+      "firstName": "Falade",
+      "lastName": "Iretomiwa",
+      "email": "iretomiwakilshi@gmail.com",
+      "phone": "08035636039",
+      "gender": "Male",
+      "subjects": [
+        "English",
+        "Maths",
+        "Physics"
+      ],
+      "url": "dkdkdkdkk",
+      "option": "fTTeacher",
+      "message": "my name is tom",
+      "id": "F88Rd4x9A4s"
+    },
+    {
+      "firstName": "Christopher",
+      "lastName": "Wilson",
+      "email": "chriswilson454@yahoo.com",
+      "phone": "15412718765",
+      "gender": "",
+      "subjects": [],
+      "url": "theiiiritthhtthhthtt",
+      "option": "fTTeacher",
+      "message": "i love to sing my name is tom by the way",
+      "id": "lSqnACO92L0"
+    },
+    {
+      "firstName": "Christopher",
+      "lastName": "Wilson",
+      "email": "chriswilson454@yahoo.com",
+      "phone": "15412718765",
+      "gender": "",
+      "subjects": [],
+      "url": "theiiiritthhtthhthtt",
+      "option": "fTTeacher",
+      "message": "i love myself",
+      "id": "Or0EEGzUmaY"
+    },
+    {
+      "firstName": "Christopher",
+      "lastName": "Wilson",
+      "email": "chriswilson454@yahoo.com",
+      "phone": "15412718765",
+      "gender": "",
+      "subjects": "",
+      "url": "theiiiritthhtthhthtt",
+      "message": "i love myself so much gannnnn",
+      "option": "fTTeacher",
+      "id": "qQmaY9Cwgqo"
+    },
+    {
+      "firstName": "Christopher",
+      "lastName": "Wilson",
+      "email": "chriswilson454@yahoo.com",
+      "phone": "15412718765",
+      "gender": "",
+      "subjects": "",
+      "url": "theiiiritthhtthhthtt",
+      "option": "",
+      "message": "i love to read",
+      "id": "UFqVim-Q4NE"
+    },
+    {
+      "firstName": "Falade",
+      "lastName": "Iretomiwa",
+      "email": "iretomiwakilshi@gmail.com",
+      "phone": "234055595",
+      "gender": "Female",
+      "subjects": [
+        "English",
+        "Maths",
+        "Physics"
+      ],
+      "url": "google.com",
+      "option": "fTTeacher",
+      "message": "i love myself so much, im out here tryna evolve with a mind working against me.....tough right?",
+      "id": "ujs6lIgu3QI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
